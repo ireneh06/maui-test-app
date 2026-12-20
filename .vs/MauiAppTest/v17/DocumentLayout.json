@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Irene\\Downloads\\MauiAppTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9687BC66-C229-4C32-99A0-2E55016B017D}|Server.ConsoleTest\\Server.ConsoleTest.csproj|c:\\users\\irene\\downloads\\mauiapptest\\server.consoletest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9687BC66-C229-4C32-99A0-2E55016B017D}|Server.ConsoleTest\\Server.ConsoleTest.csproj|solutionrelative:server.consoletest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{379FD7E4-4F34-48D2-BCB2-3497D6015639}|Server.Shared\\Server.Shared.csproj|c:\\users\\irene\\downloads\\mauiapptest\\server.shared\\usermessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{379FD7E4-4F34-48D2-BCB2-3497D6015639}|Server.Shared\\Server.Shared.csproj|solutionrelative:server.shared\\usermessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{379FD7E4-4F34-48D2-BCB2-3497D6015639}|Server.Shared\\Server.Shared.csproj|c:\\users\\irene\\downloads\\mauiapptest\\server.shared\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{379FD7E4-4F34-48D2-BCB2-3497D6015639}|Server.Shared\\Server.Shared.csproj|solutionrelative:server.shared\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BFE9DAC-A20F-4F16-8E7C-9FEC08A0FC68}|Server\\Server.csproj|c:\\users\\irene\\downloads\\mauiapptest\\server\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BFE9DAC-A20F-4F16-8E7C-9FEC08A0FC68}|Server\\Server.csproj|solutionrelative:server\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5815B9B2-E2F1-45A8-ABB7-E94218CACD91}|MauiAppTest\\MauiAppTest.csproj|c:\\users\\irene\\downloads\\mauiapptest\\mauiapptest\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5815B9B2-E2F1-45A8-ABB7-E94218CACD91}|MauiAppTest\\MauiAppTest.csproj|solutionrelative:mauiapptest\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserMessage.cs",
+              "DocumentMoniker": "C:\\Users\\Irene\\Downloads\\MauiAppTest\\Server.Shared\\UserMessage.cs",
+              "RelativeDocumentMoniker": "Server.Shared\\UserMessage.cs",
+              "ToolTip": "C:\\Users\\Irene\\Downloads\\MauiAppTest\\Server.Shared\\UserMessage.cs",
+              "RelativeToolTip": "Server.Shared\\UserMessage.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-29T07:41:05.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Constants.cs",
+              "DocumentMoniker": "C:\\Users\\Irene\\Downloads\\MauiAppTest\\Server.Shared\\Constants.cs",
+              "RelativeDocumentMoniker": "Server.Shared\\Constants.cs",
+              "ToolTip": "C:\\Users\\Irene\\Downloads\\MauiAppTest\\Server.Shared\\Constants.cs",
+              "RelativeToolTip": "Server.Shared\\Constants.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-29T07:41:03.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Irene\\Downloads\\MauiAppTest\\Server.ConsoleTest\\Program.cs",
+              "RelativeDocumentMoniker": "Server.ConsoleTest\\Program.cs",
+              "ToolTip": "C:\\Users\\Irene\\Downloads\\MauiAppTest\\Server.ConsoleTest\\Program.cs",
+              "RelativeToolTip": "Server.ConsoleTest\\Program.cs",
+              "ViewState": "AQIAAAwAAABAKDMzMzMLwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-29T07:40:53.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\Irene\\Downloads\\MauiAppTest\\Server\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Server\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\Irene\\Downloads\\MauiAppTest\\Server\\WeatherForecast.cs",
+              "RelativeToolTip": "Server\\WeatherForecast.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-29T07:40:51.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Irene\\Downloads\\MauiAppTest\\MauiAppTest\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MauiAppTest\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Irene\\Downloads\\MauiAppTest\\MauiAppTest\\App.xaml.cs",
+              "RelativeToolTip": "MauiAppTest\\App.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-29T07:40:45.096Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "dgSpecHash": "kn9UdvwfvCI=",
+  "success": false,
+  "projectFilePath": "C:\\HTL\\Schulunterlagen\\HTL 4\\Labor\\2_SemesterProjekt\\Programme\\MauiAppTest\\MauiAppTest\\MauiAppTest.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1012",
+      "level": "Error",
+      "message": "Für mindestens ein Zielframework ist die Plattformversion nicht vorhanden, obwohl eine Plattform angegeben wurde: net8.0-android, net8.0-ios, net8.0-maccatalyst",
+      "projectPath": "C:\\HTL\\Schulunterlagen\\HTL 4\\Labor\\2_SemesterProjekt\\Programme\\MauiAppTest\\MauiAppTest\\MauiAppTest.csproj",
+      "filePath": "C:\\HTL\\Schulunterlagen\\HTL 4\\Labor\\2_SemesterProjekt\\Programme\\MauiAppTest\\MauiAppTest\\MauiAppTest.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1015",
+      "level": "Error",
+      "message": "Für die folgenden PackageReference-Elemente wurde keine Version angegeben: Microsoft.Maui.Controls, Microsoft.Maui.Controls.Compatibility",
+      "projectPath": "C:\\HTL\\Schulunterlagen\\HTL 4\\Labor\\2_SemesterProjekt\\Programme\\MauiAppTest\\MauiAppTest\\MauiAppTest.csproj",
+      "filePath": "C:\\HTL\\Schulunterlagen\\HTL 4\\Labor\\2_SemesterProjekt\\Programme\\MauiAppTest\\MauiAppTest\\MauiAppTest.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
